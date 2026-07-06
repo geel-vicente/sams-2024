@@ -1,0 +1,12 @@
+# Visual Studio / Build artifacts
+bin/
+obj/
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# Database files (optional — remove these two lines if you WANT to commit your DB)
+*.mdf
+*.ldf
